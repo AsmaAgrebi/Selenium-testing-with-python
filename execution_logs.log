@@ -1,0 +1,26 @@
+2026-02-17 05:52:49,861 - ERROR - Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: MicrosoftEdge=145.0.3800.58)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6f1fe67b5
+	0x7ff6f1fe6814
+	0x7ff6f232ad4a
+	0x7ff6f1d1da9d
+	0x7ff6f1da8d96
+	0x7ff6f1dbeabf
+	0x7ff6f1d79a1c
+	0x7ff6f1d78c76
+	0x7ff6f1d79843
+	0x7ff6f1e40474
+	0x7ff6f1e3c913
+	0x7ff6f1e4cfd3
+	0x7ff6f2000e98
+	0x7ff6f2009776
+	0x7ff6f1feddf4
+	0x7ff6f1fedf39
+	0x7ff6f1fdbd72
+	0x7ff9e4a7e8d7
+	0x7ff9e536c40c
+
+2026-02-17 05:52:52,213 - INFO - Driver closed!
