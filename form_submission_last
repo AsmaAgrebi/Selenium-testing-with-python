@@ -1,0 +1,47 @@
+1.	from selenium import webdriver
+2.	from selenium.webdriver.edge.service import Service
+3.	from selenium.webdriver.common.by import By
+4.	from selenium.webdriver.support.ui import WebDriverWait
+5.	from selenium.webdriver.support import expected_conditions as EC
+6.	# import time
+7.	
+8.	# Path to Microsoft Edge WebDriver
+9.	service = Service(r"C:\Users\idris\Downloads\Projects\Selenium_Testing\Selenium Python\msedgedriver.exe")
+10.	
+11.	# Create a new Edge browser instance
+12.	driver = webdriver.Edge(service=service)
+13.	
+14.	try:
+15.	    # Navigate to login page
+16.	    driver.get("https://the-internet.herokuapp.com/login")
+17.	    
+18.	    # Make the window full screen
+19.	    driver.maximize_window()
+20.	    
+21.	    # Explicit waits instead of time.sleep() :
+22.	    wait = WebDriverWait(driver, 10)
+23.	    
+24.	    """# Find username input and enter value
+25.	    username_field = driver.find_element(By.XPATH, '//*[@id="username"]')
+26.	    username_field.send_keys("tomsmith")"""
+27.	    
+28.	    # Wait for username input and enter value
+29.	    username_field = wait.until(EC.presence_of_element_located((By.XPATH, '//*[@id="username"]')))
+30.	    username_field.send_keys("tomsmith")
+31.	    
+32.	 # Wait for password input and enter value
+33.	    password_field = wait.until(EC.presence_of_element_located((By.XPATH, '//*[@id="password"]')))
+34.	    password_field.send_keys("SuperSecretPassword!")
+35.	    
+36.	    # Wait for login button and click
+37.	    login_button = wait.until(EC.element_to_be_clickable((By.XPATH, '//*[@id="login"]/button')))
+38.	    login_button.click()
+39.	    
+40.	    # Wait for logout button to appear and click
+41.	    logout_button = wait.until(EC.element_to_be_clickable((By.XPATH, '//*[@id="content"]/div/a')))
+42.	    logout_button.click()
+43.	
+44.	finally:
+45.	    # Close the browser
+46.	    driver.quit()
+47.	

@@ -1,0 +1,33 @@
+2026-02-17 04:01:17,745 - INFO - Logging in with account: tomsmith
+2026-02-17 04:01:17,898 - INFO - Entered username and password.
+2026-02-17 04:01:18,255 - INFO - Clicked login button.
+2026-02-17 04:01:18,770 - INFO - Clicked logout button.
+2026-02-17 04:01:18,770 - INFO - Logging in with account: wrong_user
+2026-02-17 04:01:18,914 - INFO - Entered username and password.
+2026-02-17 04:01:19,000 - INFO - Clicked login button.
+2026-02-17 04:01:29,035 - ERROR - Timeout occurred: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6f1fe67b5
+	0x7ff6f1fe6814
+	0x7ff6f232ad4a
+	0x7ff6f1d83696
+	0x7ff6f1d83935
+	0x7ff6f1dc13f7
+	0x7ff6f1d7a307
+	0x7ff6f1dbf1e7
+	0x7ff6f1d79a1c
+	0x7ff6f1d78c76
+	0x7ff6f1d79843
+	0x7ff6f1e40474
+	0x7ff6f1e3c913
+	0x7ff6f1e4cfd3
+	0x7ff6f2000e98
+	0x7ff6f2009776
+	0x7ff6f1feddf4
+	0x7ff6f1fedf39
+	0x7ff6f1fdbd72
+	0x7ff9e4a7e8d7
+	0x7ff9e536c40c
+
+2026-02-17 04:01:31,799 - INFO - Browser closed.
